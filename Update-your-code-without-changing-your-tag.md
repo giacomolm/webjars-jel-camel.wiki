@@ -2,9 +2,9 @@ If you want to update your code without changing your tag, you can follow this s
 WARNING: this will delete your existing TAG
 
 
-`* git tag -d 1.0`
-`* git commit ...`
-`* git tag 1.0`
-`* git push origin :refs/tags/1.0`
-`* git push --tags`
+* git tag -d 1.0`
+* git commit ...`
+* git tag 1.0`
+* git push origin :refs/tags/1.0`
+* git push --tags`
 
